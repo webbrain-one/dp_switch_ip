@@ -1,3 +1,5 @@
+
+
 # dp_switch_ip
 drissionpage 使用插件切换ip 可在不关闭浏览器情况下切换成功
 支持 
@@ -13,6 +15,8 @@ socks5
 无认证模式和认证模式
 
 仅供娱乐 请勿模仿
+
+请确保将插件文件夹 `switch_proxy_v0.2` 解压或放置在当前目录，以匹配 `demo.py` 中的加载路径。
 
 
 解压插件
@@ -52,4 +56,4 @@ socks5
 
 
 
-![image](https://github.com/user-attachments/assets/13754fcd-2af4-4c51-b4d3-ea7cdc5472eb)
+![image](https://github.com/user-attachments/assets/13754c51-b4d3-ea7cdc5472eb)
